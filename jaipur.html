@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Jaipur - Pink City</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Font Awesome CDN -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+    <style>
+        body {
+            font-family: 'Lato', sans-serif;
+        }
+        .header {
+            background: url(./images/jaipur-hawa-mahal.jpg) no-repeat center center/cover;
+            height: 60vh;
+            color: white;
+            text-shadow: 0px 1px 3px black;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .header h1 {
+            font-size: 3rem;
+            font-weight: bold;
+        }
+        .section {
+            padding: 40px 20px;
+        }
+        .section h2 {
+            color: #ffa500;
+            margin-bottom: 20px;
+        }
+        .gallery img {
+            width: 350px;
+            height: 230px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        .card img {
+            height: 200px;
+            object-fit: cover;
+        }
+        .card h5 {
+            font-weight: 600;
+        }
+        .card p {
+            font-size: 14px;
+        }
+        footer {
+            background-color: #343a40;
+            color: white;
+            padding: 15px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        <h1>Jaipur</h1>
+    </div>
+
+    <!-- About Section -->
+    <div class="section container">
+        <h2>About Jaipur</h2>
+        <p>
+            Jaipur, the capital of Rajasthan, is famously known as the Pink City due to its distinct pink-colored buildings. 
+            Founded in 1727 by Maharaja Sawai Jai Singh II, Jaipur is renowned for its rich heritage, magnificent forts, and palaces such as the Amber Fort, City Palace, and Hawa Mahal.
+        </p>
+        <p>
+            The city beautifully blends tradition with modernity, offering visitors a chance to explore vibrant bazaars, exquisite Rajasthani cuisine, and cultural festivals. Jaipur’s architecture reflects the grandeur of Rajput kings and Mughal influences, making it a must-visit destination.
+        </p>
+    </div>
+
+    <!-- Gallery Section -->
+    <div class="section container">
+        <h2>Gallery</h2>
+        <div class="d-flex flex-wrap gap-3 gallery">
+            <img src="./images/jaipur-gallery1.jpg" alt="Amber Fort">
+            <img src="./images/jaipur-gallery2.jpg" alt="Hawa Mahal">
+            <img src="./images/jaipur-gallery3.jpg" alt="City Palace">
+        </div>
+    </div>
+
+    <!-- Nearby Hotels & Restaurants -->
+    <div class="section container">
+        <h2>Nearby Hotels & Restaurants</h2>
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+
+            <!-- Hotel 1 -->
+            <div class="col">
+                <div class="card">
+                    <img src="./images/jaipurhotel1.jpg" class="card-img-top" alt="The Oberoi Rajvilas">
+                    <div class="card-body">
+                        <h5 class="card-title">The Oberoi Rajvilas</h5>
+                        <p class="card-text">Luxury heritage resort with beautiful gardens and world-class amenities. ₹18,000/night</p>
+                        <a href="booking.html?hotel=The%20Oberoi%20Rajvilas" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Restaurant -->
+            <div class="col">
+                <div class="card">
+                    <img src="./images/jaipurreataurant1.jpg" class="card-img-top" alt="Chokhi Dhani Restaurant">
+                    <div class="card-body">
+                        <h5 class="card-title">Chokhi Dhani Restaurant</h5>
+                        <p class="card-text">Experience authentic Rajasthani cuisine and folk culture. Avg ₹1000/person</p>
+                        <a href="jaipurreservetable.html" class="btn btn-success">Reserve Table</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hotel 2 -->
+            <div class="col">
+                <div class="card">
+                    <img src="./images/jaipurhotel2.jpeg" class="card-img-top" alt="ITC Rajputana">
+                    <div class="card-body">
+                        <h5 class="card-title">ITC Rajputana</h5>
+                        <p class="card-text">5-star hotel with traditional decor and modern comforts. ₹9,000/night</p>
+                        <a href="booking.html?hotel=ITC%20Rajputana" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Itinerary Button -->
+    <div class="section text-center">
+        <a href="jaipur-itinerary.html" class="btn btn-warning btn-lg">View Itinerary</a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        &copy; 2025 Incredible India Tours | Designed by Rathore
+    </footer>
+
+</body>
+</html>

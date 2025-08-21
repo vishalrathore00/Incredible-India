@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Kanyakumari - Details</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Font Awesome CDN -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+    <style>
+        body {
+            font-family: 'Lato', sans-serif;
+        }
+        .header {
+            background: url(./images/kanyakumari.jpg) no-repeat center center/cover;
+            height: 60vh;
+            color: white;
+            text-shadow: 0px 1px 3px black;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .header h1 {
+            font-size: 3rem;
+            font-weight: bold;
+        }
+        .section {
+            padding: 40px 20px;
+        }
+        .section h2 {
+            color: #ffa500;
+            margin-bottom: 20px;
+        }
+        .gallery img {
+            width: 350px;
+            height: 230px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        .card img {
+            height: 200px;
+            object-fit: cover;
+        }
+        .card h5 {
+            font-weight: 600;
+        }
+        .card p {
+            font-size: 14px;
+        }
+        footer {
+            background-color: #343a40;
+            color: white;
+            padding: 15px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        <h1>Kanyakumari</h1>
+    </div>
+
+    <!-- About Section -->
+    <div class="section container">
+        <h2>About Kanyakumari</h2>
+        <p>
+            Kanyakumari, the southernmost tip of India, is famed for its breathtaking sunrise and sunset views over the confluence of three seas—the Arabian Sea, the Bay of Bengal, and the Indian Ocean. Known for its spiritual significance and natural beauty, it is a popular pilgrimage and tourist spot.
+        </p>
+        <p>
+            The town is home to iconic landmarks such as the Vivekananda Rock Memorial, Thiruvalluvar Statue, and the historic Kanyakumari Temple. The serene beaches, lush greenery, and vibrant local culture offer visitors a unique blend of nature, history, and spirituality.
+        </p>
+        <p>
+            Whether you want to witness the spectacular ocean views, explore temples, or enjoy local seafood cuisine, Kanyakumari offers an unforgettable travel experience at India’s edge.
+        </p>
+    </div>
+
+    <!-- Gallery Section -->
+    <div class="section container">
+        <h2>Gallery</h2>
+        <div class="d-flex flex-wrap gap-3 gallery">
+            <img src="./images/kanyakumari-gallery1.webp" alt="Sunrise at Kanyakumari" />
+            <img src="./images/kanyakumari-gallery2.webp" alt="Vivekananda Rock Memorial" />
+            <img src="./images/kanyakumari-gallery3.webp" alt="Kanyakumari Beach" />
+        </div>
+    </div>
+
+    <!-- Nearby Hotels & Restaurants -->
+    <div class="section container">
+        <h2>Nearby Hotels & Restaurants</h2>
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+
+            <!-- Hotel 1 -->
+            <div class="col">
+                <div class="card">
+                    <img src="./images/kanyahotel1.jpg" class="card-img-top" alt="Hotel Sea Breeze" />
+                    <div class="card-body">
+                        <h5 class="card-title">Hotel Sea Breeze</h5>
+                        <p class="card-text">Comfortable stay with ocean views and modern amenities. ₹3,000/night</p>
+                        <a href="booking.html?hotel=Hotel%20Sea%20Breeze" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Restaurant -->
+            <div class="col">
+                <div class="card">
+                    <img src="./images/kanyarestaurant1.jpg" class="card-img-top" alt="Bay View Restaurant" />
+                    <div class="card-body">
+                        <h5 class="card-title">Bay View Restaurant</h5>
+                        <p class="card-text">Fresh coastal cuisine with stunning sea views. Avg ₹700/person</p>
+                        <a href="kanyakumarireservetable.html" class="btn btn-success">Reserve Table</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hotel 2 -->
+            <div class="col">
+                <div class="card">
+                    <img src="./images/kanyahotel2.jpg" class="card-img-top" alt="Oceanic Retreat" />
+                    <div class="card-body">
+                        <h5 class="card-title">Oceanic Retreat</h5>
+                        <p class="card-text">Peaceful resort with beach access and spa facilities. ₹4,500/night</p>
+                        <a href="booking.html?hotel=Oceanic%20Retreat" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Itinerary Button -->
+    <div class="section text-center">
+        <a href="kanyakumari-itinerary.html" class="btn btn-warning btn-lg">View Itinerary</a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        &copy; 2025 Incredible India Tours | Designed by Rathore
+    </footer>
+
+</body>
+</html>

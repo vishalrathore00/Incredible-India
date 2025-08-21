@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Varanasi - Details</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Font Awesome CDN -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+    <style>
+        body {
+            font-family: 'Lato', sans-serif;
+        }
+        .header {
+            background: url(./images/varanasi-ghat.jpg) no-repeat center center/cover;
+            height: 60vh;
+            color: white;
+            text-shadow: 0px 1px 3px black;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .header h1 {
+            font-size: 3rem;
+            font-weight: bold;
+        }
+        .section {
+            padding: 40px 20px;
+        }
+        .section h2 {
+            color: #ffa500;
+            margin-bottom: 20px;
+        }
+        .gallery img {
+            width: 350px;
+            height: 230px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        .card img {
+            height: 200px;
+            object-fit: cover;
+        }
+        .card h5 {
+            font-weight: 600;
+        }
+        .card p {
+            font-size: 14px;
+        }
+        footer {
+            background-color: #343a40;
+            color: white;
+            padding: 15px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        <h1>Varanasi</h1>
+    </div>
+
+    <!-- About Section -->
+    <div class="section container">
+        <h2>About Varanasi</h2>
+        <p>
+            Varanasi, one of the world's oldest living cities, is the spiritual heart of India. Situated on the banks of the sacred Ganges River, it is a hub for pilgrimage, religious rituals, and cultural heritage.
+        </p>
+        <p>
+            Known for its ghats, ancient temples, vibrant festivals, and silk weaving industry, Varanasi offers a unique glimpse into the timeless traditions of India. Visitors come to witness the evening Ganga Aarti, explore narrow alleys filled with shops, and experience the city's mystical atmosphere.
+        </p>
+        <p>
+            Whether you seek spiritual solace, cultural enrichment, or historic exploration, Varanasi captivates with its profound and living history.
+        </p>
+    </div>
+
+    <!-- Gallery Section -->
+    <div class="section container">
+        <h2>Gallery</h2>
+        <div class="d-flex flex-wrap gap-3 gallery">
+            <img src="./images/varanasi-gallery1.jpg" alt="Varanasi Ghats" />
+            <img src="./images/varanasi-gallery2.bin" alt="Ganga Aarti" />
+            <img src="./images/varanasi-gallery3.jpg" alt="Temple in Varanasi" />
+        </div>
+    </div>
+
+    <!-- Nearby Hotels & Restaurants -->
+    <div class="section container">
+        <h2>Nearby Hotels & Restaurants</h2>
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+
+            <!-- Hotel 1 -->
+            <div class="col">
+                <div class="card">
+                    <img src="./images/varanasihotel1.jpg" class="card-img-top" alt="Brilliant Hotel Varanasi" />
+                    <div class="card-body">
+                        <h5 class="card-title">Brilliant Hotel Varanasi</h5>
+                        <p class="card-text">Comfortable hotel near the ghats with modern amenities. ₹3,500/night</p>
+                        <a href="booking.html?hotel=Brilliant%20Hotel%20Varanasi" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Restaurant -->
+            <div class="col">
+                <div class="card">
+                    <img src="./images/varanasirestaurant1.avif" class="card-img-top" alt="Pizzeria Varanasi" />
+                    <div class="card-body">
+                        <h5 class="card-title">Pizzeria Varanasi</h5>
+                        <p class="card-text">Popular for Italian and fusion dishes. Avg ₹700/person</p>
+                        <a href="varanasireservetable.html" class="btn btn-success">Reserve Table</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hotel 2 -->
+            <div class="col">
+                <div class="card">
+                    <img src="./images/varanasihotel2.avif" class="card-img-top" alt="Riverside Palace" />
+                    <div class="card-body">
+                        <h5 class="card-title">Riverside Palace</h5>
+                        <p class="card-text">Luxury hotel with riverside views and premium facilities. ₹7,000/night</p>
+                        <a href="booking.html?hotel=Riverside%20Palace" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Itinerary Button -->
+    <div class="section text-center">
+        <a href="varanasi-itinerary.html" class="btn btn-warning btn-lg">View Itinerary</a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        &copy; 2025 Incredible India Tours | Designed by Rathore
+    </footer>
+
+</body>
+</html>
